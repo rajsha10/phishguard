@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard AI",
+  "version": "1.0",
+  "description": "Detect phishing websites in real time",
+  "permissions": ["activeTab", "scripting"],
+  "icons": {
+    "16":  "public/logo.png",
+    "32":  "public/logo.png",
+    "48":  "public/logo.png",
+    "128": "public/logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16":  "public/logo.png",
+      "32":  "public/logo.png",
+      "48":  "public/logo.png",
+      "128": "public/logo.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": ["<all_urls>"]
+}
